@@ -1,0 +1,10 @@
+path: /Users/divitsingh/Gear DM
+train: train/images
+val: val/images
+
+names:
+  0: Helmet
+  1: Mask
+  2: Safety Vest
+  3: boots
+  4: glove
