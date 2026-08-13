@@ -1,21 +1,13 @@
-# Python cache
+
 __pycache__/
 *.pyc
-
-# Environment
 .venv/
-
-# OS files
 .DS_Store
-
-# Training runs and datasets
 runs/
 dataset/
 combined_dataset/
 temp/
 detection_results/
-
-# Archives and partial downloads
 *.zip
 *.crdownload
 train_batch*.jpg
